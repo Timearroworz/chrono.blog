@@ -20,7 +20,68 @@ const currentYear = new Date().getFullYear();
   <div
     class="border-border flex flex-col items-center justify-between border-t py-6 sm:flex-row-reverse sm:py-4"
   >
-    <Socials />
+    <div class="flex flex-wrap items-center justify-center gap-1">
+      <Socials />
+      <a
+        href="https://matrix.to/#/@timearrow:chat.lomia.uk"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="Matrix"
+        aria-label="Matrix"
+        class="group inline-block p-2 hover:rotate-6 hover:text-accent sm:p-1"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="inline-block size-6"
+          aria-hidden="true"
+        >
+          <path d="M5 3H3v18h2" />
+          <path d="M19 3h2v18h-2" />
+          <path d="M7.5 15.5V9" />
+          <path d="M7.5 11a2.25 2.25 0 0 1 4.5 0v4.5" />
+          <path d="M12 11a2.25 2.25 0 0 1 4.5 0v4.5" />
+        </svg>
+        <span class="sr-only">Matrix</span>
+      </a>
+      <a
+        href="https://social.lomia.uk/@chrono"
+        target="_blank"
+        rel="me noopener noreferrer"
+        title="Fediverse"
+        aria-label="Fediverse"
+        class="group inline-block p-2 hover:rotate-6 hover:text-accent sm:p-1"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.4"
+          stroke-linejoin="round"
+          class="inline-block size-6"
+          aria-hidden="true"
+        >
+          <path d="M12 4L19.6 9.5L16.7 18.5H7.3L4.4 9.5Z" />
+          <path d="M12 4L16.7 18.5L4.4 9.5H19.6L7.3 18.5Z" />
+          <circle cx="12" cy="4" r="1.7" fill="currentColor" stroke="none" />
+          <circle cx="19.6" cy="9.5" r="1.7" fill="currentColor" stroke="none" />
+          <circle cx="16.7" cy="18.5" r="1.7" fill="currentColor" stroke="none" />
+          <circle cx="7.3" cy="18.5" r="1.7" fill="currentColor" stroke="none" />
+          <circle cx="4.4" cy="9.5" r="1.7" fill="currentColor" stroke="none" />
+        </svg>
+        <span class="sr-only">Fediverse</span>
+      </a>
+    </div>
     <div class="my-2 flex flex-col items-center whitespace-nowrap sm:flex-row">
       <span>{t.footer.copyright} &#169; {currentYear}</span>
       <span class="hidden sm:inline">&nbsp;|&nbsp;</span>
