@@ -7,7 +7,9 @@
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
-  --font-app: var(--font-google-sans-code);
+  --font-app:
+    "LXGW WenKai Screen", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei",
+    var(--font-google-sans-code), monospace;
 }
 
 /* Light theme values */
