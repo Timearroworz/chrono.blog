@@ -1,37 +1,21 @@
----
-title: "About"
-description: "A bit about me and this blog."
----
+# About
 
-AstroPaper is a minimal, accessible and SEO-friendly blog theme built with [Astro](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
+这里是 **Chrono 时箭** 的自留地。
 
-![Astro Paper](@/assets/images/astropaper-og.jpg)
+建此博客没有什么宏大的目标，主要是想在当今碎片化的互联网里留一块完全属于自己的地方，用来整理思绪、存点笔记，以此对抗我们现在身处的这个虚无嘈杂的时代。
 
-AstroPaper provides a solid foundation for blogs, or even portfolios\_ with full markdown support, built-in dark mode, and a clean layout that works out-of-the-box.
+## 这里会写什么
 
-The blog posts in this theme also serve as guides, docs or example articles\_ making AstroPaper a flexible starting point for your next content-driven site.
+- 学习与折腾过程中的笔记、踩坑记录
+- 读过的书、玩过的游戏与发散想法
+- 一些没地方放的日常思考与生活碎片
 
-## Features
+## 关键词
 
-AstroPaper comes with a set of useful features that make content publishing easy and effective:
+- 正在探索的方向：哲学 心理学 面向生活方面的技术
+- 业余爱好：天文学 行星大气研究 密码学
+- 常驻：Telegram 或者也可以用邮件联系我
 
-- SEO-friendly
-- Fast performance
-- Light & dark mode
-- Highly customizable
-- Organizable blog posts
-- Responsive & accessible
-- Static search with [PageFind](https://pagefind.app/)
-- Automatic social image generation
+## 找到我
 
-and so much more.
-
-## Show your support
-
-If you like [AstroPaper](https://github.com/satnaing/astro-paper), consider giving it a star ⭐️.
-
-Found a bug 🐛 or have an improvement ✨ in mind? Feel free to open an [issue](https://github.com/satnaing/astro-paper/issues), submit a [pull request](https://github.com/satnaing/astro-paper/pulls) or start a [discussion](https://github.com/satnaing/astro-paper/discussions).
-
-If you find this theme helpful, you can also [sponsor me on GitHub](https://github.com/sponsors/satnaing) or [buy me a coffee](https://buymeacoffee.com/satnaing) to show your support — every penny counts.
-
-Kyay zuu! 🙏🏼
+如果你对某篇文章有想法，或者想说悄悄话，欢迎随时发邮件交流：`chrono@aster.cx`，也可以通过telegram或matrix与我联系。
