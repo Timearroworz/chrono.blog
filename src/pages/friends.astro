@@ -1,8 +1,10 @@
 ---
 import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
+import Breadcrumb from "@/components/Breadcrumb.astro";
+import Main from "@/components/Main.astro";
 import Footer from "@/components/Footer.astro";
-import Main from "@/layouts/Main.astro";
+import config from "@/config";
 
 // 每行一条：头像 | 网站名称 | 链接 | 简介 info | 标签 | 状态（后三项可不填；无头像时行首留 | 占位）
 // 只贴一个链接时会自动提取域名；行首加 # 可临时隐藏该条
@@ -86,8 +88,11 @@ const friends: FriendItem[] = rawFriends
   .filter(f => Boolean(f.url));
 ---
 
-<Layout title="Friends" description="友情链接">
+<Layout title={`友情链接 | ${config.site.title}`} description="友情链接">
   <Header />
+
+  <Breadcrumb />
+
   <Main pageTitle="友情链接" pageDesc="欢迎交换友链">
     <ul class="list-none p-0 m-0 space-y-3.5">
       {
@@ -193,6 +198,7 @@ const friends: FriendItem[] = rawFriends
       <pre class="overflow-x-auto rounded-lg border border-foreground/15 bg-foreground/5 px-4 py-3 text-sm font-mono leading-relaxed text-foreground/85 m-0"><code>{myFriendInfo}</code></pre>
     </div>
   </Main>
+
   <Footer />
 </Layout>
 
@@ -226,3 +232,11 @@ const friends: FriendItem[] = rawFriends
       if (fallback) {
         fallback.classList.remove("hidden");
         fallback.classList.add("flex");
+      }
+    },
+    true
+  );
+
+  fallbackBrokenFriendAvatars();
+  document.addEventListener("astro:page-load", fallbackBrokenFriendAvatars);
+</script>
