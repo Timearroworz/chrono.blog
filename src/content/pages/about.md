@@ -1,4 +1,7 @@
-# About
+---
+title: About
+description: 关于 Chrono 时箭
+---
 
 这里是 **Chrono 时箭** 的自留地。
 
