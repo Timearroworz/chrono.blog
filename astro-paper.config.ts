@@ -8,7 +8,7 @@ export default defineAstroPaperConfig({
     author: "Chrono 时箭",
     profile: "https://chrono.sarl/about/",
     ogImage: "default-og.jpg",
-    lang: "zh-CN",
+    lang: "en",
     timezone: "Asia/Shanghai",
     dir: "ltr",
   },
