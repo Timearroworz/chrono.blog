@@ -9,7 +9,7 @@ export default defineAstroPaperConfig({
     profile: "https://chrono.sarl/about/",
     ogImage: "default-og.jpg",
     lang: "zh-CN",
-    timezone: "Asia/Shanghai", // 若不在东八区可自行修改
+    timezone: "Asia/Shanghai",
     dir: "ltr",
   },
   posts: {
@@ -31,8 +31,6 @@ export default defineAstroPaperConfig({
   socials: [
     { name: "mail",     url: "mailto:chrono@aster.cx" },
     { name: "telegram", url: "https://t.me/Timearrowbot" },
-    // matrix 通常不在默认图标枚举里；确认 src/types/config.ts 支持后再取消注释
-    // { name: "matrix",   url: "https://matrix.to/#/@timearrow:chat.lomia.uk" },
   ],
   shareLinks: [
     { name: "whatsapp",  url: "https://wa.me/?text=" },
