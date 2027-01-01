@@ -7,7 +7,7 @@ export default defineAstroPaperConfig({
     description: "Face the Sin, Save the E.G.O.",
     author: "Chrono 时箭",
     profile: "https://chrono.sarl/about/",
-    ogImage: "default-og.jpg",
+    ogImage: "lain.jpg",
     lang: "en",
     timezone: "Asia/Shanghai",
     dir: "ltr",
@@ -30,13 +30,5 @@ export default defineAstroPaperConfig({
   socials: [
     { name: "mail",     url: "mailto:chrono@aster.cx" },
     { name: "telegram", url: "https://t.me/Timearrowbot" },
-  ],
-  shareLinks: [
-    { name: "whatsapp",  url: "https://wa.me/?text=" },
-    { name: "facebook",  url: "https://www.facebook.com/sharer.php?u=" },
-    { name: "x",         url: "https://x.com/intent/post?url=" },
-    { name: "telegram",  url: "https://t.me/share/url?url=" },
-    { name: "pinterest", url: "https://pinterest.com/pin/create/button/?url=" },
-    { name: "mail",      url: "mailto:?subject=See%20this%20post&body=" },
   ],
 });
