@@ -3,6 +3,18 @@ title: About
 description: 关于 Chrono 时箭
 ---
 
+<div style="display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; margin: 1rem 0 1.5rem;">
+  <img
+    src="/favicon.jpg"
+    alt="Chrono 头像"
+    style="width: 96px; height: 96px; max-width: none; border-radius: 50%; object-fit: cover; display: block; margin: 0; border: 2px solid var(--border); flex-shrink: 0;"
+  />
+  <div>
+    <p style="margin: 0; font-size: 1.25rem; font-weight: 700;">Chrono 时箭</p>
+    <p style="margin: 0.35rem 0 0; opacity: 0.8;">Face the Sin, Save the E.G.O.</p>
+  </div>
+</div>
+
 这里是 **Chrono 时箭** 的自留地。
 
 建此博客没有什么宏大的目标，主要是想在当今碎片化的互联网里留一块完全属于自己的地方，用来整理思绪、存点笔记，以此对抗我们现在身处的这个虚无嘈杂的时代。
