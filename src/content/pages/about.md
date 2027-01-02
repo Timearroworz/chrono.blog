@@ -33,4 +33,4 @@ description: 关于 Chrono 时箭
 
 ## 找到我
 
-如果你对某篇文章有想法，或者想说悄悄话，欢迎随时发邮件交流：`chrono@aster.cx`，也可以通过telegram或matrix与我联系。
+如果你对某篇文章有想法，或者想说悄悄话，欢迎用邮件交流，也可以通过telegram或matrix与我联系。
