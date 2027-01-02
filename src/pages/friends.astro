@@ -28,10 +28,11 @@ https://lomia.uk/static/favicon.webp | lomia | https://lomia.uk/ | 石炭碳/Car
 
 // 你自己的友链格式信息
 const myFriendInfo = `
-url: https://chrono.sarl/
-name: Chrono Drift
-info: Face the Sin, Save the E.G.O.
 favicon: https://chrono.sarl/favicon.jpg
+name: Chrono Drift
+url: https://chrono.sarl/
+info: Face the Sin, Save the E.G.O.
+
 `.trim();
 
 interface FriendItem {
@@ -96,12 +97,12 @@ const friends: FriendItem[] = rawFriends
   .filter(f => Boolean(f.url));
 ---
 
-<Layout title={`友情链接 | ${config.site.title}`} description="友情链接">
+<Layout title={`友链 | ${config.site.title}`} description="友链">
   <Header />
 
   <Breadcrumb />
 
-  <Main pageTitle="友情链接" pageDesc="欢迎交换友链，请最好与我直接联系，这样方便互相交换">
+  <Main pageTitle="友链" pageDesc="欢迎交换友链，最好与我直接联系，这样方便互相交换">
     <ul class="list-none p-0 m-0 space-y-3.5">
       {
         friends.map(friend => {
